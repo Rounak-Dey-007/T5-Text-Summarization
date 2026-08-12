@@ -159,7 +159,7 @@ Text-Summarization/
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/Rounak-Dey-007/T5-Text-Summarization.git>
 cd Text-Summarization
 ```
 
@@ -203,11 +203,11 @@ http://127.0.0.1:8000
 
 Open the address in a browser to use the web application.
 
-## Model Files
+## Fine-Tuned Model
 
-The fine-tuned model is not automatically included in this source-code repository.
+The fine-tuned T5-small model is **not included in this GitHub repository** because the model weights are larger than GitHub's standard file-size limit.
 
-The trained model directory contains files such as:
+The trained model contains:
 
 ```text
 config.json
