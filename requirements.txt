@@ -1,0 +1,16 @@
+# Core ML / NLP
+torch
+transformers
+sentencepiece
+accelerate
+
+# Data processing
+pandas
+numpy
+
+# Backend / API
+fastapi
+uvicorn[standard]
+
+# Optional: API form/file handling
+python-multipart
